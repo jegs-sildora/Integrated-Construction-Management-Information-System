@@ -1,5 +1,9 @@
 <?php
-$apiKey = "rnd_jKDCmSsOCMxcLgBmCLecg9Dzkj1o";
+$apiKey = getenv('RENDER_API_KEY');
+if (!$apiKey) {
+    fwrite(STDERR, "Set the RENDER_API_KEY environment variable before running this script.\n");
+    exit(1);
+}
 $services = [
     "icmis-gateway" => "srv-d85pj5vavr4c73d5nsag",
     "icmis-admin" => "srv-d85phinavr4c73d5mmr0",

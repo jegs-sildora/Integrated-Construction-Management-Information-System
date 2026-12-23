@@ -95,30 +95,30 @@ Since you are using a managed database on Render, you must run the SQL scripts m
 ### Deployment Settings for All Services:Language/Runtime: DockerRegion: Oregon (US West)Dockerfile Path: .Instance Type: Free
 
 ### 1. Auth ServiceName: icmis-authRoot Directory: services/authEnvironment Variables:
-DATABASE_URL: postgresql://icmis_db_main_user:EsOtnq65XnAEFjhBubkvJlzfaFqTGv7b@dpg-d85ord0js32c73all1eg-a/icmis_db_main
+DATABASE_URL: <YOUR_RENDER_INTERNAL_DATABASE_URL>
 JWT_SECRET: [Random-Secret-String]
 
 ### 2. Project ServiceName: icmis-projectRoot Directory: services/projectEnvironment Variables:
-DATABASE_URL: postgresql://icmis_db_main_user:EsOtnq65XnAEFjhBubkvJlzfaFqTGv7b@dpg-d85ord0js32c73all1eg-a/icmis_db_main
+DATABASE_URL: <YOUR_RENDER_INTERNAL_DATABASE_URL>
 AUTH_SERVICE_URL: http://icmis-auth
 WORKFORCE_SERVICE_URL: http://icmis-workforce
 
 ### 3. Budget ServiceName: icmis-budgetRoot Directory: services/budgetEnvironment Variables:
-DATABASE_URL: postgresql://icmis_db_main_user:EsOtnq65XnAEFjhBubkvJlzfaFqTGv7b@dpg-d85ord0js32c73all1eg-a/icmis_db_main
+DATABASE_URL: <YOUR_RENDER_INTERNAL_DATABASE_URL>
 AUTH_SERVICE_URL: http://icmis-auth
 PROJECT_SERVICE_URL: http://icmis-project
 
 ### 4. Procurement ServiceName: icmis-procurementRoot Directory: services/procurementEnvironment Variables:
-DATABASE_URL: postgresql://icmis_db_main_user:EsOtnq65XnAEFjhBubkvJlzfaFqTGv7b@dpg-d85ord0js32c73all1eg-a/icmis_db_main
+DATABASE_URL: <YOUR_RENDER_INTERNAL_DATABASE_URL>
 AUTH_SERVICE_URL: http://icmis-auth
 
 ### 5. Workforce ServiceName: icmis-workforceRoot Directory: services/workforceEnvironment Variables:
-DATABASE_URL: postgresql://icmis_db_main_user:EsOtnq65XnAEFjhBubkvJlzfaFqTGv7b@dpg-d85ord0js32c73all1eg-a/icmis_db_main
+DATABASE_URL: <YOUR_RENDER_INTERNAL_DATABASE_URL>
 AUTH_SERVICE_URL: http://icmis-auth
 PROJECT_SERVICE_URL: http://icmis-project
 
 ### 6. Reports ServiceName: icmis-reportsRoot Directory: services/reportsEnvironment Variables:
-DATABASE_URL: postgresql://icmis_db_main_user:EsOtnq65XnAEFjhBubkvJlzfaFqTGv7b@dpg-d85ord0js32c73all1eg-a/icmis_db_main
+DATABASE_URL: <YOUR_RENDER_INTERNAL_DATABASE_URL>
 AUTH_SERVICE_URL: http://icmis-auth
 PROJECT_SERVICE_URL: http://icmis-project
 BUDGET_SERVICE_URL: http://icmis-budget
@@ -128,7 +128,7 @@ REPORTS_SERVICE_URL: http://icmis-reports
 ADMIN_SERVICE_URL: http://icmis-admin
 
 ### 7. Admin ServiceName: icmis-adminRoot Directory: services/admin Environment Variables:
-DATABASE_URL: postgresql://icmis_db_main_user:EsOtnq65XnAEFjhBubkvJlzfaFqTGv7b@dpg-d85ord0js32c73all1eg-a/icmis_db_main
+DATABASE_URL: <YOUR_RENDER_INTERNAL_DATABASE_URL>
 
 
 PROJECT_SERVICE_URL: http://icmis-project

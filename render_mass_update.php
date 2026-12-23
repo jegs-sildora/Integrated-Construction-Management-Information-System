@@ -11,7 +11,11 @@ $services = [
     "srv-d85p9htckfvc73e3t5mg"  // icmis-auth
 ];
 
-$apiKey = "rnd_jKDCmSsOCMxcLgBmCLecg9Dzkj1o";
+$apiKey = getenv('RENDER_API_KEY');
+if (!$apiKey) {
+    fwrite(STDERR, "Set the RENDER_API_KEY environment variable before running this script.\n");
+    exit(1);
+}
 
 function callRender($url, $method, $data = null) {
     global $apiKey;

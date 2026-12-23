@@ -1,7 +1,5 @@
 <?php
 class JwtUtils {
-    private static $secret = '7424cc33bed68689ad81c6bd3a7cafc4c5572a3d7ef30ce6c0875033944d99d1';
-
     public static function generate(array $payload): string {
         $header = json_encode(['typ' => 'JWT', 'alg' => 'HS256']);
         $payload['iat'] = time();
@@ -43,6 +41,10 @@ class JwtUtils {
     }
 
     private static function getSecret(): string {
-        return (string)(getenv('JWT_SECRET') ?: self::$secret);
+        $secret = getenv('JWT_SECRET');
+        if (!$secret || strlen($secret) < 32) {
+            throw new RuntimeException('JWT_SECRET must be set to a strong value of at least 32 characters.');
+        }
+        return $secret;
     }
 }

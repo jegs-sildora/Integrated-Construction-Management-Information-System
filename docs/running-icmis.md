@@ -18,7 +18,8 @@ Before you begin, ensure you have the following installed on your machine:
 The backend services and databases are orchestrated using Docker Compose.
 
 1.  Open your terminal in the project root directory.
-2.  Run the following command to build and start all 11 containers:
+2.  Copy `.env.example` to `.env` and set a strong `JWT_SECRET` (for example, generate one with `openssl rand -hex 32`). Docker Compose reads the value from `.env`.
+3.  Run the following command to build and start all 11 containers:
     ```bash
     docker-compose up -d --build
     ```
