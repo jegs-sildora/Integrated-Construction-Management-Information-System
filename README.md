@@ -40,7 +40,7 @@
 
 ## Interactive Demo (Netlify)
 
-**Live demo:** [icmis-jegrick-sildora.netlify.app](https://icmis-jegrick-sildora.netlify.app/)
+**Live demo:** [icmis-erp.netlify.app](https://icmis-erp.netlify.app/)
 
 The repository includes a static, client-side preview of ICMIS in `demo/`, deployed to Netlify. It runs entirely in the browser with sample data and does not require PHP or PostgreSQL.
 
