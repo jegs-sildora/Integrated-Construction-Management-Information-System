@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a2c">
+  <meta name="description" content="ICMIS interactive demo — explore project operations, budget control, procurement, inventory, workforce and reports for a construction management platform.">
+  <title>ICMIS — Interactive Demo | RKJ Construction</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+      <div class="sidebar-brand">
+        <span class="brand-mark"><img src="assets/logo.png" alt="" width="42" height="42"></span>
+        <div class="brand-copy">
+          <strong>ICMIS</strong>
+          <span>Construction ERP · Demo</span>
+        </div>
+        <button class="icon-btn dark sidebar-close" id="sidebarClose" type="button" aria-label="Close navigation">
+          <span data-icon="x"></span>
+        </button>
+      </div>
+
+      <div class="sidebar-context">
+        <span data-icon="hard-hat"></span>
+        <div>
+          <span>Demo workspace</span>
+          <strong>RKJ Construction</strong>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav" aria-label="Modules"></nav>
+
+      <div class="sidebar-foot">
+        <div class="foot-links">
+          <a href="https://github.com/jegs-sildora/Integrated-Construction-Management-Information-System" target="_blank" rel="noopener noreferrer">Source code ↗</a>
+          <a href="https://jegrick-sildora.netlify.app/" target="_blank" rel="noopener noreferrer">Developer portfolio ↗</a>
+        </div>
+        <p>Static product demo with sample data. No backend or database is connected.</p>
+      </div>
+    </aside>
+
+    <div class="sidebar-backdrop" id="sidebarBackdrop" aria-hidden="true"></div>
+
+    <div class="app-main">
+      <header class="topbar">
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+          <span data-icon="menu"></span>
+        </button>
+
+        <div class="topbar-title">
+          <span class="crumb-group" id="topbarGroup">Overview</span>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <strong id="topbarPage">Dashboard</strong>
+        </div>
+
+        <div class="topbar-actions">
+          <span class="demo-chip" title="Sample data only. Changes stay in this browser.">Live demo</span>
+
+          <label class="project-switcher" id="projectSwitcher">
+            <span class="sr-only">Project context</span>
+            <span data-icon="building-2"></span>
+            <select id="projectSelector" aria-label="Project context"></select>
+            <span class="select-arrow" data-icon="chevron-down" aria-hidden="true"></span>
+          </label>
+
+          <button class="icon-btn" id="resetDemoBtn" type="button" aria-label="Reset demo data" title="Reset demo data">
+            <span data-icon="rotate"></span>
+          </button>
+        </div>
+      </header>
+
+      <main class="content" id="main-content" tabindex="-1">
+        <div class="demo-banner" role="note">
+          <div class="demo-banner-copy">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span><strong>Interactive demo.</strong> Sample data only. Changes stay in this browser.</span>
+          </div>
+          <div class="demo-banner-links">
+            <a href="#/reports">Open reports</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com/jegs-sildora/Integrated-Construction-Management-Information-System" target="_blank" rel="noopener noreferrer">Browse source ↗</a>
+          </div>
+        </div>
+
+        <div id="view" class="view"></div>
+
+        <footer class="app-footer">
+          <span>ICMIS interactive demo · Built from the Integrated Construction Management Information System</span>
+          <span><a href="https://jegrick-sildora.netlify.app/" target="_blank" rel="noopener noreferrer">Designed &amp; developed by Jegrick A. Sildora ↗</a></span>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <div id="modalRoot"></div>
+  <div id="toastRegion" class="toast-region" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div style="padding:24px;font-family:Arial,sans-serif">ICMIS interactive demo requires JavaScript. View the project source on GitHub for the full application.</div>
+  </noscript>
+
+  <script src="assets/data.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

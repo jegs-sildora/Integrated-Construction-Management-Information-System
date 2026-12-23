@@ -21,6 +21,7 @@
 ## 📋 Table of Contents
 
 - [Overview](#overview)
+- [Interactive Demo (Netlify)](#interactive-demo-netlify)
 - [Key Features](#key-features)
 - [System Architecture](#system-architecture)
 - [Technology Stack](#technology-stack)
@@ -34,6 +35,25 @@
 - [API Reference](#api-reference)
 - [Contributing](#contributing)
 - [License](#license)
+
+---
+
+## Interactive Demo (Netlify)
+
+**Live demo:** [icmis-jegrick-sildora.netlify.app](https://icmis-jegrick-sildora.netlify.app/)
+
+The repository includes a static, client-side preview of ICMIS in `demo/`, deployed to Netlify. It runs entirely in the browser with sample data and does not require PHP or PostgreSQL.
+
+- Explore project operations, budget proposals and expenses, procurement and inventory, purchase orders, suppliers, workforce attendance and payroll, reports, and audit logs.
+- Add projects and expenses, approve proposals and purchase orders, receive deliveries, mark attendance, process payroll, export CSV files, and generate printable reports.
+- Changes persist in the browser through `localStorage`; use the reset button in the header to restore sample data.
+- The PHP 8 microservices, API gateway and PostgreSQL schema remain the full backend architecture. The Netlify demo is a product preview and does not replace those services.
+
+Netlify configuration is in `netlify.toml`, with `demo` as the publish directory. To publish an update:
+
+```bash
+netlify deploy --prod --dir demo
+```
 
 ---
 
