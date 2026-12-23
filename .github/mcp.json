@@ -6,9 +6,7 @@
         "-y",
         "@render-oss/render-mcp-server"
       ],
-      "env": {
-        "RENDER_API_KEY": "rnd_jKDCmSsOCMxcLgBmCLecg9Dzkj1o"
-      }
+      "env": {}
     },
     "playwright": {
       "type": "local",
